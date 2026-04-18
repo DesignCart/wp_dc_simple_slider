@@ -1,0 +1,174 @@
+.dcss-wrap .dcss-table td,
+.dcss-wrap .dcss-table th { vertical-align: middle; }
+.dcss-actions a { margin-right: 8px; text-decoration: none; }
+.dcss-actions .dashicons { font-size: 18px; }
+.dcss-thumb { width: 90px; height: auto; border-radius: 4px; }
+
+.dcss-tabs { margin: 20px 0 0; display: flex; gap: 8px; }
+.dcss-tab-link {
+  background: #f0f0f1;
+  border: 1px solid #dcdcde;
+  padding: 10px 16px;
+  border-radius: 4px 4px 0 0;
+  cursor: pointer;
+}
+.dcss-tab-link.is-active {
+  background: #fff;
+  border-bottom-color: #fff;
+}
+.dcss-tab-panel {
+  display: none;
+  border: 1px solid #dcdcde;
+  background: #fff;
+  padding: 18px;
+  margin-bottom: 20px;
+}
+.dcss-tab-panel.is-active { display: block; }
+.dcss-device-tabs { margin: 10px 0 0; display: flex; gap: 8px; }
+.dcss-device-tab-link {
+  background: #f0f0f1;
+  border: 1px solid #dcdcde;
+  padding: 8px 14px;
+  border-radius: 4px 4px 0 0;
+  cursor: pointer;
+}
+.dcss-device-tab-link.is-active { background: #fff; border-bottom-color: #fff; }
+.dcss-device-tab-panel {
+  display: none;
+  border: 1px solid #dcdcde;
+  background: #fff;
+  padding: 14px;
+  margin-bottom: 12px;
+}
+.dcss-device-tab-panel.is-active { display: block; }
+
+.dcss-panel {
+  border: 1px solid #dcdcde;
+  border-radius: 6px;
+  background: #fff;
+  padding: 14px;
+  margin-bottom: 16px;
+}
+.dcss-panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+.dcss-panel-header input[type="search"] { min-width: 260px; }
+
+.dcss-cards {
+  min-height: 84px;
+  border: 1px dashed #dcdcde;
+  padding: 10px;
+  background: #fcfcfc;
+}
+.dcss-slide-card {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  gap: 12px;
+  padding: 10px;
+  background: #fff;
+  border: 1px solid #dcdcde;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  cursor: move;
+}
+.dcss-slide-card img {
+  width: 90px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+.dcss-meta { color: #646970; font-size: 12px; margin-top: 4px; }
+.dcss-grid-fields { display: grid; grid-template-columns: repeat(2, minmax(220px, 1fr)); gap: 8px 12px; }
+.dcss-grid-fields label { display: flex; flex-direction: column; gap: 4px; }
+.dcss-grid-fields .wp-picker-container { margin: 0; }
+.dcss-grid-fields .wp-picker-input-wrap { margin: 0; }
+.dcss-grid-fields .wp-color-result { margin: 0; }
+.dcss-field-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: #1d2327;
+  line-height: 1.3;
+  margin-bottom: 4px;
+}
+.dcss-layout-section {
+  margin: 18px 0;
+  padding: 14px;
+  border: 1px solid #dcdcde;
+  border-radius: 6px;
+  background: #fff;
+}
+.dcss-layout-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 50px);
+  gap: 10px;
+  margin: 10px 0 14px;
+}
+.dcss-layout-cell {
+  width: 50px;
+  height: 50px;
+  border-radius: 10px;
+  border: 1px solid #c3c4c7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  position: relative;
+  background: #f6f7f7;
+}
+.dcss-layout-cell input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+}
+.dcss-layout-cell span {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  color: #1d2327;
+}
+.dcss-layout-cell input:checked + span {
+  background: #2271b1;
+  color: #fff;
+}
+
+.dcss-switch { position: relative; display: inline-block; width: 52px; height: 28px; }
+.dcss-switch input { opacity: 0; width: 0; height: 0; }
+.dcss-switch-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  line-height: 1;
+}
+.dcss-switch-row > span:first-child {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+}
+.dcss-slider-toggle {
+  position: absolute;
+  inset: 0;
+  background: #c3c4c7;
+  border-radius: 34px;
+  transition: 0.2s;
+}
+.dcss-slider-toggle::before {
+  content: "";
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  left: 3px;
+  top: 3px;
+  background: #fff;
+  border-radius: 50%;
+  transition: 0.2s;
+}
+.dcss-switch input:checked + .dcss-slider-toggle { background: #2271b1; }
+.dcss-switch input:checked + .dcss-slider-toggle::before { transform: translateX(24px); }
